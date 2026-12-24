@@ -11,7 +11,7 @@ This repository holds the installers only; the source is private.
 2. Run it. The installer is not code-signed yet, so Windows SmartScreen asks first: **More info › Run anyway**.
 3. Start **Signal Lab** from the Start menu or the desktop.
 
-Needs 64-bit Windows 10 or 11; .NET is included. A portable zip is in each release too.
+Needs 64-bit Windows 10 or 11 and Microsoft's free .NET 10 Desktop Runtime (x64). The installer tells you if it is missing.
 
 ## Activation
 
